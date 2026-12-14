@@ -36,6 +36,7 @@
 | :--- | :--- |
 | 目标应用 | 拷贝漫画 |
 | 目标应用包名 | `com.copymanga.app` |
+| 适配宿主版本 | `3.1.1` |
 | 模块包名 | `io.github.fbhllh.fengkb` |
 | Hook 框架 | LSPosed |
 | Xposed API | 101–102 |
@@ -65,7 +66,7 @@
 
 ### v1.0.0
 
-- 首个正式版本发布。
+- 首个正式版本发布，适配拷贝漫画 `3.1.1` 版本。
 - 提供应用内广告去除功能。
 
 完整版本更新记录请前往 [Releases](https://github.com/Fbhllh/FengKB-Release/releases) 页面查看。
